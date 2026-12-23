@@ -51,10 +51,16 @@ internal readonly struct EquatableArray<T> :
     }
 
     /// <inheritdoc />
-    public IEnumerator<T> GetEnumerator() => this._array.AsEnumerable().GetEnumerator();
+    public IEnumerator<T> GetEnumerator()
+    {
+        return this._array.AsEnumerable().GetEnumerator();
+    }
 
     /// <inheritdoc />
-    IEnumerator IEnumerable.GetEnumerator() => this._array.GetEnumerator();
+    IEnumerator IEnumerable.GetEnumerator()
+    {
+        return this._array.GetEnumerator();
+    }
 
     /// <inheritdoc />
     public int Count => this._array.Length;

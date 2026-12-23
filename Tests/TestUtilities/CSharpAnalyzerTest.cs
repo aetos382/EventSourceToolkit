@@ -25,7 +25,10 @@ public class CSharpAnalyzerTest : AnalyzerTest<DefaultVerifier>
     }
 
     /// <inheritdoc />
-    protected override IEnumerable<DiagnosticAnalyzer> GetDiagnosticAnalyzers() => [];
+    protected override IEnumerable<DiagnosticAnalyzer> GetDiagnosticAnalyzers()
+    {
+        return [];
+    }
 
     /// <inheritdoc />
     protected override string DefaultFileExt => "cs";
