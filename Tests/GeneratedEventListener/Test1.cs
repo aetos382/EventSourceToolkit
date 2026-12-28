@@ -1,6 +1,8 @@
 using System;
 using System.Diagnostics.Tracing;
 
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+
 using Shouldly;
 
 using Aetos.EventSourceToolkit.Tests.GeneratedEventSource;

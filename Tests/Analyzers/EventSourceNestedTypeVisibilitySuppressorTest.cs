@@ -6,6 +6,7 @@ using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.Diagnostics;
 using Microsoft.CodeAnalysis.Testing;
 using Microsoft.CodeQuality.Analyzers.ApiDesignGuidelines;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 using Aetos.EventSourceToolkit.Analyzers;
 using Aetos.EventSourceToolkit.Tests.TestUtilities;

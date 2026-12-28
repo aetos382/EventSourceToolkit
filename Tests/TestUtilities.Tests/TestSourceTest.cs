@@ -1,6 +1,7 @@
 using System.Linq;
 
 using Microsoft.CodeAnalysis.Text;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 using Shouldly;
 
