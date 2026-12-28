@@ -2,6 +2,8 @@ using System;
 using System.Diagnostics.CodeAnalysis;
 using System.Diagnostics.Tracing;
 
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+
 namespace StandardEventSourceTest;
 
 [TestClass]

@@ -1,5 +1,7 @@
 using System;
 
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+
 using Shouldly;
 
 namespace Aetos.EventSourceToolkit.Tests.Common;

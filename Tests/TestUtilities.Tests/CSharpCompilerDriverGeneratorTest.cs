@@ -2,6 +2,8 @@ using System;
 using System.Linq;
 using System.Threading.Tasks;
 
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+
 using Shouldly;
 
 using Aetos.EventSourceToolkit.Tests.TestUtilities.Tests.Fixtures;
