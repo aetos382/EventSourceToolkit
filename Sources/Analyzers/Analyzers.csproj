@@ -29,6 +29,7 @@
     </EmbeddedResource>
     <EmbeddedResource Update="Properties\Resources.resx">
       <Generator></Generator>
+      <EmitLocalizableResourceStringMethod>true</EmitLocalizableResourceStringMethod>
     </EmbeddedResource>
   </ItemGroup>
 

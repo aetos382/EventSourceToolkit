@@ -125,7 +125,7 @@ EST001  | General  | Error    | An event source class must be a partial class
 
 追加先プロジェクトの `Properties` にある**すべての** resx に、`<定数名>Title` / `<定数名>Message` / `<定数名>Description` の 3 つを追加する。現在は中立（en-US）の `Resources.resx` と `Resources.ja.resx` の 2 ファイル。
 
-`Microsoft.CodeAnalysis.ResxSourceGenerator` が `Resources` クラスを生成するが、生成元は**中立の resx だけ**である。`Resources.resx` への追加を忘れると `nameof(Resources.XxxTitle)` がコンパイル エラーになり、逆に `Resources.ja.resx` への追加を忘れても黙って英語が出るだけで気づけない。両方に入れる。
+`Aetos.ResxSourceGenerator` が `Resources` クラスを生成するが、生成元は**中立の resx だけ**である。`Resources.resx` への追加を忘れると `nameof(Resources.XxxTitle)` がコンパイル エラーになり、逆に `Resources.ja.resx` への追加を忘れても黙って英語が出るだけで気づけない。両方に入れる。
 
 - キーの並び順は全ファイルで揃える。既存エントリの末尾（`</root>` の直前）に 3 つまとめて足すのが安全
 - 書式は既存に合わせる。`<data name="..." xml:space="preserve">` + 2 スペース インデント、改行は LF
