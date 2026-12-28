@@ -1,7 +1,6 @@
 ﻿<Project Sdk="MSTest.Sdk">
 
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
     <TargetFramework>net11.0</TargetFramework>
     <AssemblyName>Aetos.EventSourceToolkit.Tests.GeneratedEventSource</AssemblyName>
     <RootNamespace>$(AssemblyName)</RootNamespace>
